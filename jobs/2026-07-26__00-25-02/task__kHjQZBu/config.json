@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "task",
+        "source": "jyoti-task-repo"
+    },
+    "trial_name": "task__kHjQZBu",
+    "trials_dir": "jobs\\2026-07-26__00-25-02",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "aa4cef7d-54a2-41e5-b355-bc494dc80d7f"
+}

@@ -1,0 +1,17 @@
+Trial task__kHjQZBu failed: Docker compose command failed for environment task. Command: docker compose --project-name task__khjqzbu__env --project-directory D:\Project-ToDo\jyoti-task-repo\task\environment -f C:\Users\jyoti\AppData\Local\Temp\tmp8aveimwk\task__kHjQZBu__env-docker-compose-resources.json -f C:\Users\jyoti\scoop\persist\uv\tools\versions\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-build.yaml -f C:\Users\jyoti\AppData\Local\Temp\tmps_zjjih6\docker-compose-environment.json -f C:\Users\jyoti\AppData\Local\Temp\tmp4xuckic3\docker-compose-mounts.json build. Return code: 1. Stdout:  Image task__khjqzbu__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 571B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 31B done
+#2 DONE 0.0s
+failed to solve: the Dockerfile cannot be empty
+
+
+
+View build details: docker-desktop://dashboard/build/default/default/1l98lizi2kqnyryyp8txdd5qu
+
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
